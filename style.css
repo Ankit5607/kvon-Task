@@ -18,7 +18,15 @@
     margin-top: 100px;
     display: block;
     box-shadow: #180ee0 5px 17px 30px;
-    rotate: 45deg;
+    rotate: 10deg;
+}
 
-
+.Radio{
+    background: #e94d4d;
+}
+.checkbox{
+    background: #642ce7;
+    margin-left: 50px;
+    margin-right: 100px;
+    box-shadow: #180ee0 5px 17px 20px;
 }
